@@ -28,6 +28,22 @@ A paragraph. Leave an empty line between paragraphs.
 
 const blogPosts = [
   {
+    slug: "end-of-semester-risks",
+    date: "2026-12-01",
+    title: "End-of-Semester Risks and Progress",
+    storyPoints: 16,
+    tags: ["Reflection", "Risk planning", "Progress update"],
+    body: `
+## Risks and what success looks like
+
+One risk that is interpersonal to me that would prevent me from completing my project on time and at the best quality is the fact that thanksgiving break is happening/happened unfortunately this happened to align with the release of GTA 6 and I so happen to own it so I ended up spending most of my time either doing that or the gym as per usually when I return home for the holiday. It is a given since I tend to forget and put off things that are easy to forget and since I have not necessarily written down or given much thought to these contirbutions I did not do much over the break until saturday where I did two so I supppose I did do some productive things. In the future what I would do for a concrete plan would  be setting deadlines and urgency for completing these issues or say i need to complete one every three days before I can get on the game. When I consider the people using the software that I am using I am split since no one is using this software yet and was sort of considered legacy software before we started working on it so I do not have much of a drive to contribute because I am not sure who i am working for or the why. I have not learned too much in the way of maintenance, documentation or sustainability since the work i am doing now is no different from what I was doing over the semester so its basically the same old same old, the only difference is this is software that is way older so there are way more kinks to iron out and I have to be way more independent with my development since there is no paired programming. Another thing that may be a potential risk is the other finals I have from other classes. I had a pretty hard semester so the culmination of all of them into one final several times is bound to knock me off course to circumvent this instead of playing games i will contribute. What success will look like for me is getting an A or B in this class, and I think I am on track to do that with all the contributions I have made this past week. I say this because it is a large number of story points that legitimately help the application, and some were harder issues, so the story points will add up.
+
+## Progress update
+
+My progress has been good so far i have like 11 stoey points waiting to be merged and I have i think around 5 that already have been and I do not plan on stopping so everything is looking good right now the number is the way it is because I got lazy and waited til now to do a bunch of contributions none of them were too difficult besides the 5 story point one where it was like 3-4 issues put together, they shouldve been separated which is a lesson i have now learned no delays or anything just trying to get stuff merged I have gotten a couple things in other contributions like helping abdou and Taylor get into CAS as well as contributing to our trellos and trying to review prs too
+`
+  },
+  {
     slug: "midterm-reflection",
     date: "2026-11-08",
     title: "Midterm Reflection: Growth So Far",
