@@ -28,6 +28,21 @@ A paragraph. Leave an empty line between paragraphs.
 
 const blogPosts = [
   {
+    slug: "final-reflection",
+    date: "2026-12-08",
+    title: "Final Reflection: Collaboration, Sprints, and Patience",
+    tags: ["Reflection", "Collaboration", "Sprints"],
+    body: `
+## Looking back on the semester
+
+The good moments for this class were the ability to collaborate with a different set of students than from the summer. I got used to the cycle from the summer, so I felt as if doing the same in a class would not be particularly rewarding for me, I thought I would not learn much, however throughout the semester there was a plethora of new challenges and hurdles I would have to overcome with the set of circumstances that came with working with a new team, one of them being the fact that I was not constantly in communication with everyone, so if I needed a review or reply to someone’s comment on the other side of the room, there was no guarantee I would actually get a chance to talk with them. So, the introduction of having smaller groups made that work a lot better, we even made a Trello board to keep track of things better, so it was rewarding to have a breakthrough in terms of how to collaborate and break down teams in order to get things done faster. My personal biggest frustration with this year was the availability of the maintainer mainly Imran, I felt bad for him because he already works so hard and with a new responsibility of having all of us to supervise with our PRs too was unfair to him, especially since he usually reviews labor status form and CELTS things so I feel like there needs to be a better way where we can have constant contact with a maintainer who can actively review PRs because I feel like a lot of people won’t get stuff merged on time. The most important thing I learned this semester is definitely to be patient, since this is a class and not a job I can not expect people to do things as soon as I ask them anymore, it may take days or even weeks, and I have to dedicate myself to other issues during that time, I had to learn also how to juggle multiple things at once, it is not odd that you will have to work on 3 separate issues or wait weeks for a PR to be merged, or message a maintainer and just not ever hear back, in the future of my career I will be sure to bring this patience along with me.
+
+## The sprint cycle
+
+The sprint cycle was actually really helpful for me because it actually gave me a tangible deadline to work under, before this I was just working on things aimlessly and had no pressure to commit things and it was not until we had the sprints and presentations that I actually got the most work done. It also revealed how the team works which was usually waiting till the last second like I would do, the communication was good we had a Trello board and a group chat and we were there for each other, my estimation accuracy was good because I had the experience from the summer, I will carry forward the tracking and deadline management that I eventually learned towards my career I will leave behind the laziness for sure. I learned how to communicate best with maintainers too
+`
+  },
+  {
     slug: "end-of-semester-risks",
     date: "2026-12-01",
     title: "End-of-Semester Risks and Progress",
